@@ -17,5 +17,4 @@ Para visualizar este proyecto de manera local, sigue estos pasos:
 5. El proyecto se abrirá automáticamente en tu navegador predeterminado.
 
 ## Captura de Pantalla
-*(Nota: Reemplaza este texto y el enlace de abajo con la imagen final de tu proyecto antes de la entrega final)*
-![Captura del resultado final](./img/captura-proyecto.png)
+![Captura de mi perfil personal](./img/cap_resultado.png)
