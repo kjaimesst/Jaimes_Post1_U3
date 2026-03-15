@@ -1,0 +1,89 @@
+/* 1. Variables Globales (Custom Properties) */
+:root {
+    --color-primario: #2c3e50;
+    --color-secundario: #3498db;
+    --color-fondo: #f5f6fa;
+    --color-texto: #333333;
+    --color-blanco: #ffffff;
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Reset Global y Box Model (Requisito fundamental) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    /* Añadimos un padding superior para que el header fijo no tape el contenido */
+    padding-top: 80px;
+}
+
+/* 3. Header Fijo (Position: fixed) */
+header {
+    background-color: var(--color-primario);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header nav a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: var(--color-secundario);
+}
+
+/* Contenedor Principal */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: var(--color-blanco);
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* 4. Posicionamiento de la Tarjeta de Perfil (Relative / Absolute) */
+.tarjeta-perfil {
+    text-align: center;
+}
+
+.contenedor-imagen {
+    /* El contenedor padre debe ser relativo para que el hijo absoluto se guíe por él */
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.contenedor-imagen img {
+    width: 160px;
+    height: 160px;
+    border-radius: 5
